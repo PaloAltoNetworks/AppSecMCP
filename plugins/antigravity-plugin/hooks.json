@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "./scripts/scan.sh combined PreToolUse",
+            "command": "cortexcli code ai-hook --agent antigravity --framework combined",
             "timeout": 60
           }
         ]
@@ -18,7 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "./scripts/scan.sh iac PostToolUse",
+            "command": "cortexcli code ai-hook --agent antigravity --framework iac",
             "timeout": 60
           }
         ]
