@@ -1,0 +1,43 @@
+{
+  "name": "cortex-appsec",
+  "version": "1.0.0",
+  "description": "Shift security left in Codex with real-time SAST guardrails and supply chain package risk enrichment powered by Cortex AppSec.",
+  "author": {
+    "name": "Palo Alto Networks",
+    "url": "https://www.paloaltonetworks.com/cortex"
+  },
+  "homepage": "https://www.paloaltonetworks.com/cortex",
+  "repository": "https://github.com/PaloAltoNetworks/AppSecMCP",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "appsec",
+    "sast",
+    "supply-chain",
+    "mcp",
+    "palo-alto-networks",
+    "cortex"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Cortex AppSec",
+    "shortDescription": "Secure AI-generated code",
+    "longDescription": "Palo Alto Networks Cortex AppSec acts as a real-time security gateway for AI-assisted coding. It fetches organization-specific SAST rules and secure coding standards (get_security_context_plan), enriches dependencies with supply chain risk data to catch malicious and typosquatted packages (enrich_packages), and scans file edits for secrets, SCA and IaC issues via cortexcli hooks. Requires a Cortex tenant and an API key with AppSec permissions.",
+    "developerName": "Palo Alto Networks",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Fetch SAST security context plan",
+      "Enrich packages with supply chain risk",
+      "Scan file edits for secrets, SCA and IaC issues"
+    ],
+    "websiteURL": "https://www.paloaltonetworks.com/cortex",
+    "supportURL": "https://support.paloaltonetworks.com/",
+    "privacyPolicyURL": "https://www.paloaltonetworks.com/legal-notices/privacy",
+    "defaultPrompt": [
+      "Get the security context plan before writing this feature.",
+      "Check these dependencies for supply chain risk."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

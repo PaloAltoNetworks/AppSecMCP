@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "matcher": "create|edit|apply_patch",
+        "bash": "cortexcli code ai-hook --agent copilot --framework combined || true",
+        "powershell": "cortexcli code ai-hook --agent copilot --framework combined; exit 0",
+        "env": {
+          "CORTEX_COPILOT_HOOK_EVENT": "preToolUse",
+          "CORTEX_HIDE_UPDATE_NOTICE": "1"
+        },
+        "timeoutSec": 60
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "matcher": "create|edit|apply_patch",
+        "bash": "cortexcli code ai-hook --agent copilot --framework iac || true",
+        "powershell": "cortexcli code ai-hook --agent copilot --framework iac; exit 0",
+        "env": {
+          "CORTEX_COPILOT_HOOK_EVENT": "postToolUse",
+          "CORTEX_HIDE_UPDATE_NOTICE": "1"
+        },
+        "timeoutSec": 60
+      }
+    ]
+  }
+}

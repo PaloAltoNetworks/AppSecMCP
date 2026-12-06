@@ -1,0 +1,20 @@
+{
+  "name": "cortex-appsec-marketplace",
+  "interface": {
+    "displayName": "Cortex AppSec (Palo Alto Networks)"
+  },
+  "plugins": [
+    {
+      "name": "cortex-appsec",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

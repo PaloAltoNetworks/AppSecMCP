@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cortex-appsec",
+  "version": "1.0.0",
+  "description": "Shift security left in GitHub Copilot: cortexcli hooks scan file edits for secrets, SCA and IaC issues with Cortex AppSec.",
+  "author": {
+    "name": "Palo Alto Networks",
+    "url": "https://www.paloaltonetworks.com/cortex"
+  },
+  "homepage": "https://www.paloaltonetworks.com/cortex",
+  "repository": "https://github.com/PaloAltoNetworks/AppSecMCP",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "appsec",
+    "sast",
+    "supply-chain",
+    "palo-alto-networks",
+    "cortex"
+  ]
+}

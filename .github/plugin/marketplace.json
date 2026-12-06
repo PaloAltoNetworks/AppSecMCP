@@ -1,0 +1,18 @@
+{
+  "name": "cortex-appsec-marketplace",
+  "owner": {
+    "name": "Palo Alto Networks"
+  },
+  "metadata": {
+    "description": "Palo Alto Networks Cortex AppSec plugins for GitHub Copilot.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cortex-appsec",
+      "description": "Shift security left in GitHub Copilot: cortexcli hooks scan file edits for secrets, SCA and IaC issues with Cortex AppSec.",
+      "version": "1.0.0",
+      "source": "./plugins/copilot-plugin"
+    }
+  ]
+}

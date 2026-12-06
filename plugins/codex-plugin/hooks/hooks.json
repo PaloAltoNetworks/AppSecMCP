@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cortexcli code ai-hook --agent codex --framework combined",
+            "statusMessage": "Cortex AppSec: scanning edit for secrets and SCA issues"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "apply_patch|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cortexcli code ai-hook --agent codex --framework iac",
+            "statusMessage": "Cortex AppSec: scanning IaC changes"
+          }
+        ]
+      }
+    ]
+  }
+}

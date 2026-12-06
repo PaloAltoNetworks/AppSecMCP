@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cortex-appsec",
+  "displayName": "Cortex AppSec",
+  "version": "1.0.0",
+  "description": "Real-time SAST guardrails, supply chain package risk enrichment, and secrets/SCA scanning of agent file edits, powered by Palo Alto Networks Cortex AppSec.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Get the security context plan before writing this feature",
+    "Check these dependencies for supply chain risk"
+  ],
+  "author": {
+    "name": "Palo Alto Networks",
+    "url": "https://www.paloaltonetworks.com/cortex"
+  },
+  "homepage": "https://www.paloaltonetworks.com/cortex",
+  "repository": "https://github.com/PaloAltoNetworks/AppSecMCP",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "appsec",
+    "sast",
+    "supply-chain",
+    "mcp",
+    "palo-alto-networks",
+    "cortex"
+  ]
+}
