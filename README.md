@@ -185,26 +185,25 @@ agy plugin validate ./plugins/antigravity-plugin
 agy plugin install ./plugins/antigravity-plugin
 ```
 
-The plugin stays disabled until its MCP variables are set: turn it on in `/plugin`
+The plugin stays disabled until it's configured: turn it on in `/plugin`
 (**Installed** tab) or in the App under **Customizations > Installed**, and enter
-`CORTEX_API_BASE_URL`, `CORTEX_API_KEY` and `CORTEX_API_KEY_ID`.
+your Cortex API **host** (e.g. `api-<tenant>.xdr.us.paloaltonetworks.com`, without
+`https://`), API key and key ID.
 
-To install without the CLI, copy `plugins/antigravity-plugin` into
-`~/.gemini/config/plugins/` (all workspaces) or `.agents/plugins/` in a workspace.
-
-The hooks read the credentials from the environment, so also export them before
-launching Antigravity:
+The hooks don't receive those values; they read credentials from the environment.
+Export them, then start Antigravity from that terminal (sessions opened from the
+Dock or a desktop shortcut don't load `~/.zshrc`). Hooks require macOS or Linux.
 
 ```bash
-export CORTEX_API_BASE_URL="your-cortex-base-url"
+export CORTEX_API_BASE_URL="api-<tenant>.xdr.us.paloaltonetworks.com"
 export CORTEX_API_KEY="your-cortex-api-key"
 export CORTEX_API_KEY_ID="your-cortex-key-id"
 ```
 
 On findings the pre-write scan blocks the write (`deny`) and Antigravity passes the
-findings to the agent, which tells you and rewrites the file safely. IaC findings from the post-write scan are not shown
-(Antigravity's PostToolUse hooks can only return `{}`). See
-[`plugins/antigravity-plugin/README.md`](plugins/antigravity-plugin/README.md).
+findings to the agent, which tells you and rewrites the file safely. IaC findings
+from the post-write scan are not shown (Antigravity's PostToolUse hooks can only
+return `{}`). See [`plugins/antigravity-plugin/README.md`](plugins/antigravity-plugin/README.md).
 
 ### GitHub Copilot (CLI, app, VS Code)
 

@@ -1,16 +1,16 @@
 {
   "mcpServers": {
     "cortex-appsec": {
-      "url": "${CORTEX_API_BASE_URL}/public_api/appsec/v1/stream/mcp",
+      "url": "https://${CORTEX_API_HOST}/public_api/appsec/v1/stream/mcp",
       "headers": {
         "Authorization": "${CORTEX_API_KEY}",
         "x-xdr-auth-id": "${CORTEX_API_KEY_ID}"
       },
       "variables": [
         {
-          "name": "CORTEX_API_BASE_URL",
-          "title": "Cortex API base URL",
-          "description": "Base URL of your Cortex API gateway, including https:// and without a trailing slash, e.g. https://api-<tenant>.xdr.us.paloaltonetworks.com"
+          "name": "CORTEX_API_HOST",
+          "title": "Cortex API host",
+          "description": "Hostname of your Cortex API gateway only, without https:// or a trailing slash, e.g. api-<tenant>.xdr.us.paloaltonetworks.com"
         },
         {
           "name": "CORTEX_API_KEY",

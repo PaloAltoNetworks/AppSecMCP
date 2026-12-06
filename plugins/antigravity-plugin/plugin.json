@@ -6,8 +6,9 @@
   "description": "Real-time SAST guardrails, supply chain package risk enrichment, and secrets/SCA scanning of agent file edits, powered by Palo Alto Networks Cortex AppSec.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Get the security context plan before writing this feature",
-    "Check these dependencies for supply chain risk"
+    "Fetch our Cortex AppSec security context plan before writing this feature",
+    "Use Cortex AppSec to check these dependencies for malicious or typosquatted packages",
+    "Review this file against our Cortex AppSec secure coding rules"
   ],
   "author": {
     "name": "Palo Alto Networks",
