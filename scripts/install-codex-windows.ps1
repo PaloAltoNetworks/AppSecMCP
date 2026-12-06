@@ -33,7 +33,7 @@
     and warns if that build doesn't support Codex yet.
 
 .PARAMETER RepoUrl
-    Git URL of the AppSecMCP repo. Default: https://github.com/eymass/AppSecMCP.git
+    Git URL of the AppSecMCP repo. Default: https://github.com/PaloAltoNetworks/AppSecMCP.git
 
 .PARAMETER InstallDir
     Where to clone the repo. Default: %USERPROFILE%\AppSecMCP
@@ -52,7 +52,7 @@ param(
     [Parameter(Mandatory = $true)] [string] $ApiKeyId,
     [string] $ApiKey,
     [string] $CortexCliExe,
-    [string] $RepoUrl = 'https://github.com/eymass/AppSecMCP.git',
+    [string] $RepoUrl = 'https://github.com/PaloAltoNetworks/AppSecMCP.git',
     [string] $InstallDir = (Join-Path $HOME 'AppSecMCP'),
     [switch] $SkipLogin
 )
@@ -212,7 +212,7 @@ try {
     Resolve-DnsName $ApiHost -ErrorAction Stop | Out-Null
     Write-Ok 'DNS resolves'
 } catch {
-    Write-Warn "Cannot resolve $ApiHost. Check the URL (QA tenants use .xdr-qa2-uat.us.paloaltonetworks.com) and the VM's network."
+    Write-Warn "Cannot resolve $ApiHost. Check the API base URL and your network connection."
 }
 
 # --- 6. Plugin repo + marketplace ------------------------------------------------
