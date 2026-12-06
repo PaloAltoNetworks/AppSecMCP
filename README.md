@@ -47,8 +47,7 @@ AppSecMCP/
 │   │
 │   ├── antigravity-plugin/
 │   │   ├── plugin.json         # Antigravity manifest (root plugin.json)
-│   │   ├── hooks.json          # Antigravity hook schema (named group → events)
-│   │   ├── scripts/scan.sh
+│   │   ├── hooks.json          # Antigravity hooks → cortexcli code ai-hook --agent antigravity
 │   │   ├── mcp_config.json     # ${VAR} via mcpServers.<server>.variables
 │   │   ├── assets/logo.png
 │   │   └── README.md
@@ -190,14 +189,15 @@ The plugin stays disabled until it's configured: turn it on in `/plugin`
 your Cortex API **host** (e.g. `api-<tenant>.xdr.us.paloaltonetworks.com`, without
 `https://`), API key and key ID.
 
-The hooks don't receive those values; they read credentials from the environment.
-Export them, then start Antigravity from that terminal (sessions opened from the
-Dock or a desktop shortcut don't load `~/.zshrc`). Hooks require macOS or Linux.
+The hooks don't receive those values; they read credentials from the environment
+(macOS, Linux and Windows). On macOS and Linux, start Antigravity from a terminal so
+it picks up your shell exports; on Windows, use `setx` and restart Antigravity.
 
 ```bash
 export CORTEX_API_BASE_URL="api-<tenant>.xdr.us.paloaltonetworks.com"
 export CORTEX_API_KEY="your-cortex-api-key"
 export CORTEX_API_KEY_ID="your-cortex-key-id"
+export CORTEX_HIDE_UPDATE_NOTICE=1
 ```
 
 On findings the pre-write scan blocks the write (`deny`) and Antigravity passes the
