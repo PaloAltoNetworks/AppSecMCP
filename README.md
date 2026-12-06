@@ -49,7 +49,6 @@ AppSecMCP/
 │   │   ├── plugin.json         # Antigravity manifest (root plugin.json)
 │   │   ├── hooks.json          # Antigravity hooks → cortexcli code ai-hook --agent antigravity
 │   │   ├── mcp_config.json     # ${VAR} via mcpServers.<server>.variables
-│   │   ├── skills/cortex-appsec-fix/SKILL.md  # scan → fix → rescan skill
 │   │   ├── assets/logo.png
 │   │   └── README.md
 │   │
@@ -205,8 +204,7 @@ export CORTEX_HIDE_UPDATE_NOTICE=1
 On findings the pre-write scan blocks the write (`deny`) and Antigravity passes the
 findings to the agent, which tells you and rewrites the file safely. IaC findings
 from the post-write scan are not shown (Antigravity's PostToolUse hooks can only
-return `{}`). The plugin also ships the `cortex-appsec-fix` skill (see the Copilot section).
-See [`plugins/antigravity-plugin/README.md`](plugins/antigravity-plugin/README.md).
+return `{}`). See [`plugins/antigravity-plugin/README.md`](plugins/antigravity-plugin/README.md).
 
 ### GitHub Copilot (CLI, app, VS Code)
 
