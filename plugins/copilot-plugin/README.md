@@ -9,6 +9,9 @@ and VS Code with the Copilot session target):
   post-write findings are also passed to the model.
 - **MCP tools** (configured separately, see step 3): `get_security_context_plan` and
   `enrich_packages`.
+- **`cortex-appsec-fix` skill**: ask the agent to scan and fix security issues. It runs
+  `cortexcli code scan` locally (no upload), fixes the findings, checks any new dependency
+  versions with `enrich_packages`, and rescans until the scan is clean.
 
 ## Requirements
 

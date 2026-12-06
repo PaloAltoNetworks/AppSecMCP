@@ -56,6 +56,7 @@ AppSecMCP/
 │       ├── plugin.json         # Agent Plugins 1.0 manifest ($schema, metadata only)
 │       ├── com.github.copilot/
 │       │   └── hooks/hooks.json  # Copilot hook schema (version 1, camelCase, bash + powershell)
+│       ├── skills/cortex-appsec-fix/SKILL.md  # scan → fix → rescan skill
 │       └── README.md           # no mcp.json: MCP server is configured by the user
 │
 ├── LICENSE
@@ -236,6 +237,10 @@ export CORTEX_API_KEY_ID="your-cortex-key-id"
 The plugin doesn't ship the MCP server, because Copilot doesn't expand
 variables in a plugin's remote MCP config. Add it once with
 `copilot mcp add --transport http --header "Authorization: <key>" --header "x-xdr-auth-id: <key-id>" cortex-appsec <base-url>/public_api/appsec/v1/stream/mcp`.
+
+The plugin ships the `cortex-appsec-fix` skill: ask Copilot to scan and fix security
+issues, and it runs `cortexcli code scan` locally (no upload), fixes the findings
+(checking new dependency versions with `enrich_packages`), and rescans until clean.
 See [`plugins/copilot-plugin/README.md`](plugins/copilot-plugin/README.md).
 
 ---
