@@ -24,6 +24,7 @@ macOS and Linux (add to `~/.zshrc` or `~/.bashrc`):
 export CORTEX_API_BASE_URL="https://api-<tenant>.xdr.us.paloaltonetworks.com"
 export CORTEX_API_KEY="<api-key>"
 export CORTEX_API_KEY_ID="<api-key-id>"
+export CORTEX_HIDE_UPDATE_NOTICE=1
 ```
 
 Windows (PowerShell, then open a new terminal):
@@ -32,7 +33,10 @@ Windows (PowerShell, then open a new terminal):
 setx CORTEX_API_BASE_URL "https://api-<tenant>.xdr.us.paloaltonetworks.com"
 setx CORTEX_API_KEY "<api-key>"
 setx CORTEX_API_KEY_ID "<api-key-id>"
+setx CORTEX_HIDE_UPDATE_NOTICE 1
 ```
+
+`CORTEX_HIDE_UPDATE_NOTICE=1` keeps `cortexcli`'s update notice out of the hook output.
 
 ## 2. Install from a local clone
 
