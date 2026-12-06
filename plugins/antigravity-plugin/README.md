@@ -9,6 +9,9 @@ and Windows:
   vulnerable dependencies before it's written. If the scan finds something, the write is
   blocked and the agent is told why, so it can fix the code and try again. Written files
   are also scanned for IaC misconfigurations.
+- **`cortex-appsec-fix` skill**: ask the agent to scan and fix security issues. It runs
+  `cortexcli code scan` locally (no upload), fixes the findings, checks any new dependency
+  versions with `enrich_packages`, and rescans until the scan is clean.
 
 ## Before you start
 
